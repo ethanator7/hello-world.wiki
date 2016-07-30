@@ -1,0 +1,1 @@
+In this project, being my first, I will likely make a bunch of commits and play around with a bunch of different things that i don't know how to use yet. Therefore, this project will likely be garbage by the time I finally create a new one. Try not to laugh too hard at how dumb I am.
